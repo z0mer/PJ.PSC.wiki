@@ -1,23 +1,26 @@
-# MVP (Produto Mínimo Viável)
+# MVP - Programa de Suporte ao Condutor: Next Help ❇️
 
-O MVP do PSC foca em entregar valor aos usuários rapidamente, com as funcionalidades essenciais para resolver os problemas mais críticos.  As funcionalidades incluídas no MVP são:
+O MVP do Next Help tem como foco principal conectar motoristas a prestadores de serviços de forma rápida e eficiente em situações de emergência, além de fornecer informações úteis para a manutenção preventiva do veículo.
 
-* **Cadastro e login de usuários (motoristas):**  Fluxo de cadastro simplificado com informações essenciais.  Login via email e senha.  Integração com redes sociais (futuro).
-* **Cadastro de veículos:**  Cadastro de um ou mais veículos por usuário, com informações como marca, modelo, ano e placa.
-* **Busca de prestadores de serviços:** Busca por tipo de serviço (mecânico, guincho, borracheiro, etc.) e localização (com geolocalização).  Exibição dos resultados em lista e mapa, com informações básicas dos prestadores (nome, distância, avaliação).
-* **Visualização de detalhes do prestador:**  Exibe informações detalhadas sobre o prestador, incluindo tipo de serviço, contato, endereço, avaliações e comentários de outros usuários, fotos (futuro), e preço médio dos serviços.
-* **Solicitação de serviços:**  Funcionalidade para o usuário enviar uma solicitação de serviço ao prestador, informando o tipo de serviço necessário, a localização do veículo e uma breve descrição do problema.
-* **Acesso a tutoriais de autoajuda:** Biblioteca de tutoriais em texto, imagens e vídeos, categorizados por tipo de problema (ex: problemas elétricos, pneus, motor, bateria).  Busca por palavra-chave.
+## Funcionalidades Essenciais
 
-**Funcionalidades excluídas do MVP (por enquanto):**
+**1. Cadastro e Perfil do Usuário:**
 
-* Cadastro e login de prestadores de serviços.
-* Sistema de avaliação e feedback para prestadores.
-* Registro de manutenções.
-* Integração com computador de bordo.
-* Pagamento online.
+* Cadastro simplificado via email ou redes sociais (Facebook, Google, etc.).
+* Criação de perfil com informações básicas do motorista (nome, email, telefone) e veículo (marca, modelo, ano).
 
+**2. Localização de Prestadores de Serviços:**
 
-**Justificativa:**
+* Busca por tipo de serviço (mecânico, reboque, guincho, eletricista, borracheiro, etc.).
+* Geolocalização para encontrar prestadores próximos à localização do usuário, com opção de busca por endereço ou CEP.
+* Exibição de informações básicas dos prestadores em uma lista e em um mapa, incluindo nome, contato, distância, avaliação média e preço médio dos serviços.
 
-O MVP foca em validar a ideia central do PSC: conectar motoristas a prestadores de serviços de forma rápida e eficiente em situações de emergência.  As funcionalidades excluídas do MVP serão adicionadas em versões futuras, após a validação do produto principal e o feedback dos usuários.
+**3. Tutoriais de Autoajuda:**
+
+* Biblioteca de tutoriais em texto, imagens e vídeos para problemas comuns, como trocar pneu, verificar óleo, realizar uma chupeta, etc.
+* Conteúdo organizado por categorias (mecânica, elétrica, pneus, etc.) e com busca por palavra-chave.
+
+**4. Feedback e Avaliação de Prestadores:**
+
+* Sistema de avaliação dos serviços utilizados, com opção de atribuir notas (estrelas) e escrever comentários.
+* Histórico de avaliações e comentários visível para outros usuários, para auxiliar na escolha de prestadores confiáveis.
