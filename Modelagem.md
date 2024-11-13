@@ -1,45 +1,48 @@
 # Diagrama de Casos de Uso
 
-[Diagrama em Mermaid - igual ao anterior]
+[FOTO DO DIAGRAMA AQUI!]
 
 ## Descrição dos Casos de Uso
 
-**(Continuação da descrição dos casos de uso)**
+**Atores:**
 
-**Exemplo de Caso de Uso Detalhado:**
+* **Motorista:** Usuário do aplicativo que busca serviços automotivos.
+* **Prestador:** Profissional ou empresa que oferece serviços automotivos (mecânico, guincho, etc.).
 
-**Caso de Uso: Buscar Prestador**
+**Casos de Uso - Motorista:**
 
-* **Ator:** Motorista
-* **Objetivo:** Encontrar prestadores de serviços que atendam às suas necessidades.
-
-* **Pré-condições:**
-    * O motorista deve estar logado no aplicativo.
-    * O motorista deve ter permitido o acesso à sua localização (opcional).
-
-* **Fluxo Principal:**
-
-    1. O motorista acessa a tela de Busca.
-    2. O motorista informa o tipo de serviço desejado (ex: "mecânico").
-    3. O sistema exibe uma lista de prestadores que oferecem o serviço, ordenados por proximidade (se a localização estiver habilitada) ou por avaliação.
-    4. O motorista pode refinar a busca usando filtros adicionais (ex: raio de atendimento, avaliação mínima).
-    5. O motorista seleciona um prestador da lista para visualizar seus detalhes.
-
-* **Fluxos Alternativos:**
-
-    * **FA1 - Localização não habilitada:** Se o motorista não tiver habilitado o acesso à sua localização, o sistema exibirá uma mensagem solicitando a permissão e permitirá que o motorista informe sua localização manualmente.
-    * **FA2 - Nenhum prestador encontrado:** Se nenhum prestador for encontrado para o serviço e filtros especificados, o sistema exibirá uma mensagem informando o resultado e sugerindo que o motorista amplie a área de busca ou remova alguns filtros.
-
-* **Pós-condições:**
-    * O sistema exibe uma lista de prestadores que atendem aos critérios de busca.
-    * O motorista pode selecionar um prestador para visualizar seus detalhes.
+* **Cadastrar-se:** Permite ao motorista criar uma conta no Next Help, fornecendo informações como nome, email e senha.
+* **Cadastrar Veículo:** Permite ao motorista cadastrar um ou mais veículos em sua conta, informando marca, modelo, ano, etc.
+* **Login Motorista:**  Permite o acesso do motorista ao aplicativo após a autenticação.
+* **Buscar Prestador:** Permite ao motorista buscar prestadores de serviços por tipo de serviço, localização e outros filtros.
+* **Visualizar Detalhes do Prestador:** Permite ao motorista visualizar informações detalhadas sobre um prestador selecionado, como avaliações, localização, contato, serviços oferecidos e preços.
+* **Solicitar Serviço:** Permite ao motorista enviar uma solicitação de serviço a um prestador escolhido.
+* **Avaliar Prestador:**  Permite ao motorista avaliar a qualidade do serviço prestado, deixando um feedback (nota e comentário).
+* **Acessar Tutoriais:** Permite ao motorista acessar a biblioteca de tutoriais de autoajuda.
+* **Gerenciar Perfil:** Permite ao motorista editar suas informações de perfil, como nome, email, telefone e senha.
+* **Sair:** Encerra a sessão do motorista no aplicativo.
 
 
-**(Repita esse nível de detalhe para os outros casos de uso)**
+**Casos de Uso - Prestador:**
+
+* **Cadastrar-se (Fora do MVP):** Permite ao prestador criar uma conta no Next Help, fornecendo informações como nome, email, senha, tipo de serviço, área de atendimento, etc.
+* **Login Prestador (Fora do MVP):** Permite o acesso do prestador ao aplicativo após a autenticação.
+* **Visualizar Solicitações (Fora do MVP):** Permite ao prestador visualizar as solicitações de serviço recebidas.
+* **Aceitar/Recusar Solicitação (Fora do MVP):** Permite ao prestador aceitar ou recusar uma solicitação de serviço.
+* **Atualizar Status do Serviço (Fora do MVP):** Permite ao prestador atualizar o status do serviço (ex: "A Caminho", "Em Andamento", "Concluído").
+* **Gerenciar Perfil (Fora do MVP):** Permite ao prestador editar suas informações de perfil, como nome, email, telefone, tipo de serviço, área de atendimento, etc.
+* **Sair (Fora do MVP):** Encerra a sessão do prestador no aplicativo.
+
+
+**Observações:**
+
+* Os casos de uso marcados como "(Fora do MVP)"  não fazem parte do Produto Mínimo Viável e serão implementados em versões futuras do aplicativo.
+* Este diagrama e a descrição dos casos de uso podem ser refinados e expandidos conforme o projeto evolui.  Diagramas de sequência ou de atividades podem ser adicionados para detalhar ainda mais o fluxo de cada caso de uso.
+
 
 # Diagrama de Domínio
 
-[Diagrama em Mermaid - igual ao anterior]
+[FOTO DO DIAGRAMA VAI AQUI!]
 
 ## Descrição das Classes
 
@@ -97,11 +100,3 @@
 # Protótipos
 
 [Nesta seção, inclua imagens dos seus protótipos, com legendas explicativas para cada tela.  Se possível, crie um protótipo interativo usando uma ferramenta como Figma, Adobe XD ou InVision e inclua o link aqui.]
-
-**Exemplo:**
-
-![Tela de Login](link-para-imagem-tela-login.png)
-
-**Tela de Login:**  Esta tela permite que o usuário faça login no aplicativo usando seu email e senha.  Há também opções para recuperar a senha esquecida e para cadastrar uma nova conta.
-
-[Repita para as outras telas do protótipo]
