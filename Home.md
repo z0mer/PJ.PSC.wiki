@@ -47,7 +47,7 @@ O público-alvo do PSC é amplo e abrange:
     * [Protótipos](Modelagem/Prototipos)
 * [Recursos Tecnológicos](Recursos-Tecnologicos)
 * [Histórias de Usuário](Historias-de-Usuario)
-    * [Cadastro de Consumidor](Historias-de-Usuario/1-cadastro-de-consumidor-motorista)
+    * [Cadastro de Consumidor](Historias-de-Usuario/Cadastro-de-Consumidor-Motorista)
 * [Regras de Negócio](Regras-de-Negocio)
 * [Processos de Negócio](Processos-de-Negocio)
 * [Contribuindo](Contribuindo)
