@@ -35,25 +35,6 @@ O público-alvo do PSC é amplo e abrange:
 * **Confiabilidade:** Avaliações, comentários e histórico de outros usuários auxiliam na escolha de prestadores de serviços confiáveis e qualificados.
 * **Transparência:**  Informações claras sobre preços, serviços e disponibilidade dos prestadores.# 
 
-## Sumário
-
-* [MVP (Produto Mínimo Viável)](MVP)
-* [Requisitos](Requisitos)
-    * [Requisitos Funcionais](Requisitos/Requisitos-Funcionais)
-    * [Requisitos Não Funcionais](Requisitos/Requisitos-Nao-Funcionais)
-* [Modelagem](Modelagem)
-    * [Diagrama de Casos de Uso](Modelagem/Casos-de-Uso)
-    * [Diagrama de Domínio](Modelagem/Dominio)
-    * [Protótipos](Modelagem/Prototipos)
-* [Recursos Tecnológicos](Recursos-Tecnologicos)
-* [Histórias de Usuário](Historias-de-Usuario)
-    * [Cadastro de Consumidor](Historias-de-Usuario/Cadastro-de-Consumidor-Motorista)
-* [Regras de Negócio](Regras-de-Negocio)
-* [Processos de Negócio](Processos-de-Negocio)
-* [Contribuindo](Contribuindo)
-* [FAQ (Perguntas Frequentes)](FAQ)
-* [Glossário](Glossario)
-
 ## Equipe
 * Anna Carolina Ribeiro Pires Zomer
 * Gabriel Balbine de Andrades
