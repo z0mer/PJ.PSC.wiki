@@ -1,4 +1,4 @@
-# Welcome!
+# Welcome! 👋
 
 Bem-vindo à wiki do projeto NEXT HELP, sendo um PSC, Programa de Suporte ao Condutor! Este documento abrangente fornece informações detalhadas sobre todos os aspectos do projeto, desde a concepção e requisitos até a modelagem, tecnologia e processos de negócio.  A wiki é um recurso valioso para desenvolvedores, stakeholders e qualquer pessoa interessada em entender o funcionamento do NEXT HELP.
 
