@@ -55,10 +55,7 @@ O público-alvo do PSC é amplo e abrange:
 * [Glossário](Glossario)
 
 ## Equipe
-
 * Anna Carolina Ribeiro Pires Zomer
 * Gabriel Balbine de Andrades
 * Humberto de Oliveira Pellegrini
 * Luis Augusto Moreira Marim
-
-
