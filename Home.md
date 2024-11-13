@@ -37,17 +37,17 @@ O público-alvo do PSC é amplo e abrange:
 
 ## Sumário
 
-* [Visão Geral do Projeto](Visao-Geral)
 * [MVP (Produto Mínimo Viável)](MVP)
 * [Requisitos](Requisitos)
-    * [Requisitos Funcionais](Requisitos/Funcionais)
-    * [Requisitos Não Funcionais](Requisitos/Nao-Funcionais)
+    * [Requisitos Funcionais](Requisitos/Requisitos-Funcionais)
+    * [Requisitos Não Funcionais](Requisitos/Requisitos-Nao-Funcionais)
 * [Modelagem](Modelagem)
     * [Diagrama de Casos de Uso](Modelagem/Casos-de-Uso)
     * [Diagrama de Domínio](Modelagem/Dominio)
     * [Protótipos](Modelagem/Prototipos)
-* [Tecnologia](Tecnologia)
+* [Recursos Tecnológicos](Recursos-Tecnologicos)
 * [Histórias de Usuário](Historias-de-Usuario)
+    * [Cadastro de Consumidor](Historias-de-Usuario/1-cadastro-de-consumidor-motorista)
 * [Regras de Negócio](Regras-de-Negocio)
 * [Processos de Negócio](Processos-de-Negocio)
 * [Contribuindo](Contribuindo)
